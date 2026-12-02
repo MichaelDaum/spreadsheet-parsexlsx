@@ -2,6 +2,8 @@ Revision history for Spreadsheet-ParseXLSX
 
 {{$NEXT}}
 
+0.38  2026-12-02
+
      - Merge pull request #28 from mithnb/master
      - Multi line data is not being handled correctly
 
