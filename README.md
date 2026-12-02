@@ -4,7 +4,7 @@ Spreadsheet::ParseXLSX - parse XLSX files
 
 # VERSION
 
-version 0.37
+version 0.38
 
 # SYNOPSIS
 
@@ -153,6 +153,7 @@ Jesse Luehrs <doy@tozt.net>
 - Meredith Howard <mhoward@roomag.org>
 - Michael Conrad <mike@nrdvana.net>
 - Michael Daum <daum@michaeldaumconsulting.com>
+- Mithun Bhattacharya <mithun@luke.tatooni.stream>
 - Nick Moore <nick.moore@strategicdata.com.au>
 - oharakouhei <gofue0723@gmail.com>
 - rdboisvert <rdbprog@gmail.com>
